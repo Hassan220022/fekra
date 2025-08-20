@@ -1,0 +1,23 @@
+{
+    "mcpServers": {
+        "supabase-direct": {
+            "command": "uvx",
+            "args": [
+                "supabase-mcp-server@latest"
+            ],
+            "env": {
+                "SUPABASE_URL": "https://uplwvjwljumqmitovqqn.supabase.co",
+                "SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVwbHd2andsanVtcW1pdG92cXFuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTQwNTg4MjYsImV4cCI6MjA2OTYzNDgyNn0.c6ZOAL2R2dY6ibbpQDNFKEAvb8fBzbmcAX-HjwIa-iM"
+            },
+            "disabled": true,
+            "autoApprove": [
+                "list_projects",
+                "get_project",
+                "list_tables",
+                "execute_sql",
+                "get_project_url",
+                "get_anon_key"
+            ]
+        }
+    }
+}
